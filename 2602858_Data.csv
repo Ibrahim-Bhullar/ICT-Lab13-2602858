@@ -1,0 +1,4 @@
+request_id,student_name,student_id,title,description,category,date,status
+REQ-001,Demo Student A,DEMO001,Timetable Query,Please clarify the lab timetable.,Timetable,24-11-2026,Pending
+REQ-002,Demo Student B,DEMO002,Lab Location,Where is the computer lab?,Classroom / Office Location,25-11-2026,In Progress
+REQ-003,Demo Student C,DEMO003,Portal Access,Unable to access the student portal.,IT Support,26-11-2026,Resolved
